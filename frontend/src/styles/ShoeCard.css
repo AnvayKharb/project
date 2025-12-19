@@ -1,0 +1,54 @@
+/* Shoe Card */
+.shoe-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: none;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.shoe-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+}
+
+.shoe-image {
+  height: 200px;
+  object-fit: cover;
+  background-color: #f8f9fa;
+}
+
+.shoe-category {
+  display: inline-block;
+  font-size: 0.75rem;
+  padding: 0.5rem 0.75rem;
+  border-radius: 20px;
+}
+
+.shoe-price {
+  border-top: 1px solid #dee2e6;
+  padding-top: 1rem;
+}
+
+.shoe-price h5 {
+  font-size: 1.5rem;
+}
+
+/* Form Controls */
+.shoe-card .form-select,
+.shoe-card .form-control {
+  border-radius: 6px;
+  border: 1px solid #dee2e6;
+}
+
+.shoe-card .form-select:focus,
+.shoe-card .form-control:focus {
+  border-color: #0d6efd;
+  box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.25);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .shoe-image {
+    height: 150px;
+  }
+}
