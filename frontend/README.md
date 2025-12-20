@@ -45,6 +45,7 @@ frontend/
 ## Features
 
 ### User Features
+
 - ✅ Browse shoes by category
 - ✅ Search and filter products
 - ✅ View product details with size and quantity selection
@@ -54,6 +55,7 @@ frontend/
 - ✅ Responsive design for all devices
 
 ### Technical Features
+
 - ✅ React Router for navigation
 - ✅ Context API for state management
 - ✅ Bootstrap 5 for responsive UI
@@ -64,23 +66,27 @@ frontend/
 ## Installation
 
 ### Prerequisites
+
 - Node.js (v14 or higher)
 - npm or yarn
 
 ### Setup Steps
 
 1. **Install dependencies:**
+
 ```bash
 npm install
 ```
 
 2. **Configure environment variables:**
-Create a `.env` file in the frontend directory:
+   Create a `.env` file in the frontend directory:
+
 ```
 REACT_APP_API_URL=http://localhost:5000/api
 ```
 
 3. **Start development server:**
+
 ```bash
 npm start
 ```
@@ -90,12 +96,14 @@ The application will open at `http://localhost:3000`
 ## Available Scripts
 
 ### Development
+
 ```bash
 npm start          # Start development server
 npm test           # Run tests
 ```
 
 ### Production
+
 ```bash
 npm run build      # Build optimized production bundle
 ```
@@ -105,22 +113,26 @@ npm run build      # Build optimized production bundle
 The frontend communicates with the Flask backend via REST APIs:
 
 ### Authentication Endpoints
+
 - `POST /api/auth/signup` - User registration
 - `POST /api/auth/login` - User login
 
 ### Product Endpoints
+
 - `GET /api/shoes` - Get all shoes
 - `GET /api/shoes/:id` - Get shoe details
 - `GET /api/shoes/category/:category` - Get shoes by category
 - `GET /api/shoes/search?q=query` - Search shoes
 
 ### Cart Endpoints
+
 - `GET /api/cart` - Get cart items
 - `POST /api/cart/add` - Add item to cart
 - `DELETE /api/cart/:id` - Remove from cart
 - `PUT /api/cart/:id` - Update cart item
 
 ### Order Endpoints
+
 - `POST /api/orders` - Create order
 - `GET /api/orders` - Get user orders
 - `GET /api/orders/:id` - Get order details
@@ -128,24 +140,28 @@ The frontend communicates with the Flask backend via REST APIs:
 ## Component Documentation
 
 ### Header Component
+
 - Displays navigation menu
 - Shows cart item count badge
 - Displays user info and logout button when authenticated
 - Fully responsive mobile menu
 
 ### ShoeCard Component
+
 - Displays product information
 - Size and quantity selection
 - Add to cart functionality
 - Shows rating and stock status
 
 ### Shop Page
+
 - Displays all products in a grid
 - Category filter buttons
 - Search functionality
 - Loading and error states
 
 ### Cart Page
+
 - Displays cart items in a table
 - Quantity adjustment
 - Order summary with calculations
@@ -153,12 +169,14 @@ The frontend communicates with the Flask backend via REST APIs:
 - Checkout functionality
 
 ### Authentication Pages
+
 - Clean, modern form design
 - Form validation
 - Error handling
 - Links between login and signup
 
 ### Orders Page
+
 - Displays user's order history
 - Shows order status with color-coded badges
 - Order details including delivery info
@@ -167,12 +185,14 @@ The frontend communicates with the Flask backend via REST APIs:
 ## State Management
 
 ### Cart Context
+
 - Global cart state
 - Add/remove/update items
 - LocalStorage persistence
 - Quantity management
 
 ### Auth Context
+
 - User authentication state
 - Login/signup methods
 - Logout functionality
@@ -181,6 +201,7 @@ The frontend communicates with the Flask backend via REST APIs:
 ## Styling
 
 The application uses:
+
 - **Bootstrap 5** for responsive grid and components
 - **Custom CSS** for page-specific styling
 - **CSS Flexbox** for layouts
@@ -212,16 +233,19 @@ The application uses:
 ## Troubleshooting
 
 ### API Connection Issues
+
 - Ensure backend server is running on `http://localhost:5000`
 - Check `.env` configuration
 - Verify CORS settings on backend
 
 ### Cart Not Persisting
+
 - Check browser localStorage settings
 - Ensure JavaScript is enabled
 - Clear browser cache if needed
 
 ### Authentication Issues
+
 - Verify backend authentication endpoints
 - Check token format in localStorage
 - Ensure cookies/token settings match backend

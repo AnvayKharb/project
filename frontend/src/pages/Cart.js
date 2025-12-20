@@ -11,7 +11,7 @@ import {
 } from 'react-bootstrap';
 import { useNavigate } from 'react-router-dom';
 import { useCart } from '../context/CartContext';
-import { shoeService, orderService } = from '../services';
+import { shoeService, orderService } from '../services';
 import '../styles/Cart.css';
 
 const Cart = () => {

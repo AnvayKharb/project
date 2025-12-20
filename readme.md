@@ -17,6 +17,37 @@ This project is developed as an **academic and portfolio project** to demonstrat
 
 ---
 
+## ⚡ Quick Start
+
+### Prerequisites
+- Node.js (v14 or higher)
+- Python 3.8+
+- MongoDB
+
+### Backend Setup
+```bash
+cd backend
+python3 -m venv venv
+source venv/bin/activate  # On Windows: venv\Scripts\activate
+pip install -r requirements.txt
+cp .env.example .env  # Edit with your config
+python seed_data.py   # Seed sample data
+python app.py         # Or use: ./start.sh
+```
+
+Backend runs at: `http://localhost:5000`
+
+### Frontend Setup
+```bash
+cd frontend
+npm install
+npm start
+```
+
+Frontend runs at: `http://localhost:3000`
+
+---
+
 ## 🚀 Features
 
 ### 🛍️ User Features
@@ -59,30 +90,40 @@ This project is developed as an **academic and portfolio project** to demonstrat
 ## 📂 Project Structure
 
 ```bash
-shoe-ecommerce/
+shoekart/
 │
-├── frontend/
+├── frontend/                 # React Frontend
+│   ├── public/
 │   ├── src/
-│   │   ├── components/
-│   │   ├── pages/
-│   │   ├── services/
+│   │   ├── components/      # Reusable components
+│   │   ├── pages/          # Page components
+│   │   ├── services/       # API services
+│   │   ├── context/        # React context providers
+│   │   ├── styles/         # CSS files
 │   │   ├── App.js
 │   │   └── index.js
-│   └── package.json
+│   ├── package.json
+│   └── README.md
 │
-├── backend/
-│   ├── app.py
-│   ├── config.py
-│   ├── routes/
-│   ├── models/
-│   ├── controllers/
-│   └── requirements.txt
+├── backend/                  # Flask Backend API
+│   ├── models/              # Database models
+│   │   ├── user.py
+│   │   ├── shoe.py
+│   │   ├── cart.py
+│   │   └── order.py
+│   ├── routes/              # API routes
+│   │   ├── auth_routes.py
+│   │   ├── shoe_routes.py
+│   │   ├── cart_routes.py
+│   │   └── order_routes.py
+│   ├── app.py              # Main Flask app
+│   ├── database.py         # MongoDB connection
+│   ├── seed_data.py        # Sample data seeder
+│   ├── requirements.txt    # Python dependencies
+│   ├── start.sh           # Startup script
+│   └── README.md
 │
-├── database/
-│   └── mongodb_schema.json
-│
-├── README.md
-└── .gitignore
+└── README.md
 
 
 
