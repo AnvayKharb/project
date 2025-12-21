@@ -1,11 +1,17 @@
 /* Shop Container */
 .shop-container {
-  background-color: #fff;
+  background: var(--primary-bg);
+  min-height: 80vh;
 }
 
 .shop-container h1 {
-  color: #212529;
+  color: var(--text-primary);
   margin-bottom: 2rem;
+  font-weight: 700;
+  background: var(--gradient-accent);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
 }
 
 /* Category Filter */
@@ -17,32 +23,60 @@
 }
 
 .category-filter .btn {
-  transition: all 0.3s ease;
+  transition: var(--transition);
   border-radius: 20px;
   font-weight: 500;
+  border: 2px solid var(--border-color);
 }
 
 .category-filter .btn-primary {
-  background-color: #007bff;
+  background: var(--gradient-accent);
+  border: none;
+}
+
+.category-filter .btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(139, 92, 246, 0.4);
 }
 
 .category-filter .btn-outline-primary {
-  border-radius: 20px;
+  background: transparent;
+  border: 2px solid var(--accent-primary);
+  color: var(--accent-primary);
+}
+
+.category-filter .btn-outline-primary:hover {
+  background: var(--accent-primary);
+  color: white;
+  transform: translateY(-2px);
 }
 
 /* Search Input */
 .input-group {
   border-radius: 8px;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  box-shadow: var(--shadow-md);
 }
 
 .input-group .form-control {
-  border: 1px solid #dee2e6;
+  background: var(--secondary-bg);
+  border: 1px solid var(--border-color);
+  color: var(--text-primary);
 }
 
 .input-group .form-control:focus {
-  box-shadow: none;
-  border-color: #0d6efd;
+  box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.2);
+  border-color: var(--accent-primary);
+  background: var(--card-bg);
+}
+
+.input-group .form-control::placeholder {
+  color: var(--text-secondary);
+}
+
+.input-group .btn {
+  background: var(--gradient-accent);
+  border: none;
+  color: white;
 }
 
 /* Responsive */

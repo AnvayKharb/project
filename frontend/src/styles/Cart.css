@@ -1,21 +1,30 @@
 /* Cart Container */
 .cart-container {
-  background-color: #fff;
+  background: var(--primary-bg);
   padding: 2rem !important;
+  min-height: 80vh;
 }
 
 .cart-container h1 {
-  color: #212529;
+  color: var(--text-primary);
   margin-bottom: 2rem;
+  font-weight: 700;
+  background: var(--gradient-accent);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
 }
 
 /* Cart Table */
 .cart-table {
-  background-color: #fff;
+  background: var(--card-bg);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
 }
 
 .cart-table thead {
-  background-color: #212529;
+  background: var(--gradient-accent);
   color: white;
 }
 
@@ -23,37 +32,55 @@
   border: none;
   font-weight: 600;
   padding: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
 }
 
 .cart-table tbody td {
   vertical-align: middle;
   padding: 1rem;
-  border-bottom: 1px solid #dee2e6;
+  border-bottom: 1px solid var(--border-color);
+  color: var(--text-primary);
+}
+
+.cart-table tbody tr {
+  transition: var(--transition);
 }
 
 .cart-table tbody tr:hover {
-  background-color: #f8f9fa;
+  background: var(--card-hover-bg);
 }
 
 .cart-item-img {
   width: 80px;
   height: 80px;
   object-fit: cover;
-  border-radius: 8px;
+  border-radius: 12px;
+  box-shadow: var(--shadow-sm);
 }
 
 /* Cart Summary */
 .cart-summary {
-  border: 2px solid #dee2e6;
-  border-radius: 12px;
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
   position: sticky;
   top: 80px;
+  box-shadow: var(--shadow-lg);
+  transition: var(--transition);
+}
+
+.cart-summary:hover {
+  box-shadow: 0 16px 48px rgba(139, 92, 246, 0.3);
+  border-color: var(--accent-primary);
 }
 
 .cart-summary .card-header {
-  background-color: #007bff;
+  background: var(--gradient-accent);
   color: white;
-  border-radius: 10px 10px 0 0;
+  border-radius: 15px 15px 0 0;
+  font-weight: 700;
+  letter-spacing: 0.5px;
 }
 
 .cart-summary .card-body {
@@ -61,7 +88,24 @@
 }
 
 .cart-summary .form-control {
-  border-radius: 6px;
+  background: var(--secondary-bg);
+  border: 1px solid var(--border-color);
+  color: var(--text-primary);
+  border-radius: 8px;
+}
+
+.cart-summary .form-control:focus {
+  border-color: var(--accent-primary);
+  box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.2);
+}
+
+.cart-summary .text-muted {
+  color: var(--text-secondary) !important;
+}
+
+.cart-summary h5,
+.cart-summary h4 {
+  color: var(--text-primary);
 }
 
 /* Responsive */
