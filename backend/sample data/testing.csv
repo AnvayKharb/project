@@ -1,0 +1,7 @@
+id,name,brand,category,gender,price,final_price,stock,rating
+SHOE001,Nike Air Zoom Pegasus 40,Nike,Running Shoes,Men,9999,8999,25,4.6
+SHOE002,Adidas Ultraboost 22,Adidas,Sports Shoes,Women,15999,13599,18,4.8
+SHOE003,Puma Smash v2,Puma,Casual Shoes,Unisex,3499,2799,40,4.3
+SHOE004,Woodland Leather Boots,Woodland,Boots,Men,7499,7124,12,4.5
+SHOE005,Skechers Go Walk 6,Skechers,Walking Shoes,Women,5999,5279,22,4.7
+

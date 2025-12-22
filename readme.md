@@ -20,11 +20,13 @@ This project is developed as an **academic and portfolio project** to demonstrat
 ## ⚡ Quick Start
 
 ### Prerequisites
+
 - Node.js (v14 or higher)
 - Python 3.8+
 - MongoDB
 
 ### Backend Setup
+
 ```bash
 cd backend
 python3 -m venv venv
@@ -38,6 +40,7 @@ python app.py         # Or use: ./start.sh
 Backend runs at: `http://localhost:5000`
 
 ### Frontend Setup
+
 ```bash
 cd frontend
 npm install
@@ -51,6 +54,7 @@ Frontend runs at: `http://localhost:3000`
 ## 🚀 Features
 
 ### 🛍️ User Features
+
 - Browse shoes by category (Sports, Casual, Formal, Sneakers, etc.)
 - View shoe details (price, size, brand, images)
 - Add / remove shoes from cart
@@ -59,6 +63,7 @@ Frontend runs at: `http://localhost:3000`
 - Place orders
 
 ### 🧑‍💼 Admin Features (Optional)
+
 - Add, update, and delete shoe products
 - Manage inventory
 - View customer orders
@@ -68,6 +73,7 @@ Frontend runs at: `http://localhost:3000`
 ## 🛠️ Tech Stack
 
 ### Frontend
+
 - React.js
 - JavaScript (ES6+)
 - HTML5 & CSS3
@@ -75,6 +81,7 @@ Frontend runs at: `http://localhost:3000`
 - Bootstrap / Tailwind CSS (optional)
 
 ### Backend
+
 - Python
 - Flask
 - Flask-RESTful
@@ -82,6 +89,7 @@ Frontend runs at: `http://localhost:3000`
 - JWT Authentication (optional)
 
 ### Database
+
 - MongoDB
 - PyMongo / Flask-PyMongo
 
@@ -127,3 +135,4 @@ shoekart/
 
 
 
+```

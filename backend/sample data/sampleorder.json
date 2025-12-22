@@ -1,0 +1,35 @@
+[
+  {
+    "order_id": "ORD1001",
+    "user_id": "USR001",
+    "product_id": "SHOE001",
+    "quantity": 1,
+    "size": 9,
+    "price_paid": 8999,
+    "payment_method": "UPI",
+    "order_status": "Delivered",
+    "order_date": "2025-02-01"
+  },
+  {
+    "order_id": "ORD1002",
+    "user_id": "USR002",
+    "product_id": "SHOE003",
+    "quantity": 2,
+    "size": 8,
+    "price_paid": 5598,
+    "payment_method": "Credit Card",
+    "order_status": "Shipped",
+    "order_date": "2025-02-03"
+  },
+  {
+    "order_id": "ORD1003",
+    "user_id": "USR003",
+    "product_id": "SHOE005",
+    "quantity": 1,
+    "size": 7,
+    "price_paid": 5279,
+    "payment_method": "Cash on Delivery",
+    "order_status": "Processing",
+    "order_date": "2025-02-05"
+  }
+]

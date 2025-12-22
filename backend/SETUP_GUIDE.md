@@ -5,6 +5,7 @@
 ### Step 1: Install MongoDB
 
 #### On macOS:
+
 ```bash
 # Install MongoDB via Homebrew
 brew tap mongodb/brew
@@ -18,6 +19,7 @@ mongosh
 ```
 
 #### On Ubuntu/Debian:
+
 ```bash
 # Import MongoDB public GPG key
 wget -qO - https://www.mongodb.org/static/pgp/server-7.0.asc | sudo apt-key add -
@@ -35,6 +37,7 @@ sudo systemctl enable mongod
 ```
 
 #### On Windows:
+
 1. Download MongoDB Community Server from https://www.mongodb.com/try/download/community
 2. Run the installer
 3. MongoDB will start automatically as a Windows service
@@ -67,6 +70,7 @@ nano .env
 ```
 
 Default configuration:
+
 ```
 MONGODB_URI=mongodb://localhost:27017/shoekart
 JWT_SECRET_KEY=shoekart-secret-key-change-in-production-2024
@@ -81,6 +85,7 @@ python seed_data.py
 ```
 
 This will add 12 sample shoes to your database:
+
 - Nike Air Max 270
 - Adidas Ultraboost 22
 - Converse Chuck Taylor All Star
@@ -97,11 +102,13 @@ This will add 12 sample shoes to your database:
 ### Step 5: Start the Server
 
 #### Option 1: Using the startup script (Recommended)
+
 ```bash
 ./start.sh
 ```
 
 #### Option 2: Manual start
+
 ```bash
 python app.py
 ```
@@ -115,16 +122,19 @@ The server will start at: **http://localhost:5000**
 ### Using cURL
 
 1. **Check server health:**
+
 ```bash
 curl http://localhost:5000/api/health
 ```
 
 2. **Browse all shoes:**
+
 ```bash
 curl http://localhost:5000/api/shoes
 ```
 
 3. **Register a user:**
+
 ```bash
 curl -X POST http://localhost:5000/api/auth/signup \
   -H "Content-Type: application/json" \
@@ -136,6 +146,7 @@ curl -X POST http://localhost:5000/api/auth/signup \
 ```
 
 4. **Login:**
+
 ```bash
 curl -X POST http://localhost:5000/api/auth/login \
   -H "Content-Type: application/json" \
@@ -148,6 +159,7 @@ curl -X POST http://localhost:5000/api/auth/login \
 ### Using Postman
 
 Import the Postman collection:
+
 1. Open Postman
 2. Click "Import"
 3. Select `ShoeKart_API.postman_collection.json`
@@ -158,9 +170,11 @@ Import the Postman collection:
 ## 🔧 Common Issues & Solutions
 
 ### Issue 1: MongoDB Connection Error
+
 **Error:** `Connection refused to MongoDB`
 
 **Solution:**
+
 ```bash
 # Check if MongoDB is running
 brew services list  # On macOS
@@ -172,9 +186,11 @@ sudo systemctl start mongod  # Linux
 ```
 
 ### Issue 2: Port Already in Use
+
 **Error:** `Address already in use: 5000`
 
 **Solution:**
+
 ```bash
 # Find and kill process using port 5000
 lsof -ti:5000 | xargs kill -9
@@ -183,9 +199,11 @@ lsof -ti:5000 | xargs kill -9
 ```
 
 ### Issue 3: Module Import Errors
+
 **Error:** `ModuleNotFoundError: No module named 'flask'`
 
 **Solution:**
+
 ```bash
 # Make sure virtual environment is activated
 source venv/bin/activate
@@ -195,9 +213,11 @@ pip install -r requirements.txt
 ```
 
 ### Issue 4: JWT Token Issues
+
 **Error:** `Missing Authorization Header`
 
 **Solution:**
+
 - Ensure you're including the Authorization header in requests
 - Format: `Authorization: Bearer YOUR_JWT_TOKEN`
 - Get token from login/signup response
@@ -209,6 +229,7 @@ pip install -r requirements.txt
 The application uses 4 main collections:
 
 ### 1. users
+
 ```javascript
 {
   _id: ObjectId,
@@ -221,6 +242,7 @@ The application uses 4 main collections:
 ```
 
 ### 2. shoes
+
 ```javascript
 {
   _id: ObjectId,
@@ -238,6 +260,7 @@ The application uses 4 main collections:
 ```
 
 ### 3. carts
+
 ```javascript
 {
   _id: ObjectId,
@@ -257,6 +280,7 @@ The application uses 4 main collections:
 ```
 
 ### 4. orders
+
 ```javascript
 {
   _id: ObjectId,
@@ -284,10 +308,12 @@ The application uses 4 main collections:
 ## 🚀 Next Steps
 
 1. **Frontend Integration:**
+
    - Update frontend API URL to `http://localhost:5000`
    - Test all endpoints with the React app
 
 2. **Add More Features:**
+
    - Admin dashboard
    - Payment gateway integration
    - Email notifications
@@ -303,24 +329,24 @@ The application uses 4 main collections:
 
 ## 📝 API Quick Reference
 
-| Endpoint | Method | Auth | Description |
-|----------|--------|------|-------------|
-| `/api/health` | GET | No | Health check |
-| `/api/auth/signup` | POST | No | Register user |
-| `/api/auth/login` | POST | No | Login user |
-| `/api/auth/me` | GET | Yes | Get current user |
-| `/api/shoes` | GET | No | **Browse all shoes** |
-| `/api/shoes/:id` | GET | No | Get shoe details |
-| `/api/shoes/category/:cat` | GET | No | Filter by category |
-| `/api/shoes/search?q=query` | GET | No | Search shoes |
-| `/api/cart` | GET | Yes | Get cart |
-| `/api/cart/add` | POST | Yes | Add to cart |
-| `/api/cart/:itemId` | PUT | Yes | Update cart item |
-| `/api/cart/:itemId` | DELETE | Yes | Remove from cart |
-| `/api/orders` | POST | Yes | Create order |
-| `/api/orders` | GET | Yes | Get user orders |
-| `/api/orders/:id` | GET | Yes | Get order details |
-| `/api/orders/:id/cancel` | PUT | Yes | Cancel order |
+| Endpoint                    | Method | Auth | Description          |
+| --------------------------- | ------ | ---- | -------------------- |
+| `/api/health`               | GET    | No   | Health check         |
+| `/api/auth/signup`          | POST   | No   | Register user        |
+| `/api/auth/login`           | POST   | No   | Login user           |
+| `/api/auth/me`              | GET    | Yes  | Get current user     |
+| `/api/shoes`                | GET    | No   | **Browse all shoes** |
+| `/api/shoes/:id`            | GET    | No   | Get shoe details     |
+| `/api/shoes/category/:cat`  | GET    | No   | Filter by category   |
+| `/api/shoes/search?q=query` | GET    | No   | Search shoes         |
+| `/api/cart`                 | GET    | Yes  | Get cart             |
+| `/api/cart/add`             | POST   | Yes  | Add to cart          |
+| `/api/cart/:itemId`         | PUT    | Yes  | Update cart item     |
+| `/api/cart/:itemId`         | DELETE | Yes  | Remove from cart     |
+| `/api/orders`               | POST   | Yes  | Create order         |
+| `/api/orders`               | GET    | Yes  | Get user orders      |
+| `/api/orders/:id`           | GET    | Yes  | Get order details    |
+| `/api/orders/:id/cancel`    | PUT    | Yes  | Cancel order         |
 
 ---
 

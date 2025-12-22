@@ -36,7 +36,9 @@ backend/
 ## 🔥 Key Features Implemented
 
 ### 1. **Browse Now Functionality** ✨
+
 The main feature you requested - users can browse all available shoes:
+
 - **Endpoint:** `GET /api/shoes`
 - **Features:**
   - Returns all shoes in the database
@@ -45,15 +47,18 @@ The main feature you requested - users can browse all available shoes:
   - Ready to connect to frontend "Browse Now" button
 
 ### 2. **Complete E-Commerce API**
+
 Built a full-featured REST API with:
 
 #### Authentication (`/api/auth`)
+
 - ✅ User signup with password hashing (bcrypt)
 - ✅ User login with JWT tokens
 - ✅ Get current user profile
 - ✅ Token-based authentication middleware
 
 #### Shoes/Products (`/api/shoes`)
+
 - ✅ **Browse all shoes** (Browse Now)
 - ✅ Get shoe by ID
 - ✅ Filter by category (Sports, Casual, Formal, Sneakers, Boots)
@@ -61,6 +66,7 @@ Built a full-featured REST API with:
 - ✅ Create, update, delete shoes (admin features)
 
 #### Shopping Cart (`/api/cart`)
+
 - ✅ Get user's cart with full shoe details
 - ✅ Add items to cart (with size and quantity)
 - ✅ Update cart items (change size/quantity)
@@ -69,6 +75,7 @@ Built a full-featured REST API with:
 - ✅ Auto-merge duplicate items (same shoe + size)
 
 #### Orders (`/api/orders`)
+
 - ✅ Create order from cart
 - ✅ Get user's order history
 - ✅ Get specific order details
@@ -93,22 +100,23 @@ Built a full-featured REST API with:
 
 The seed script adds **12 diverse shoes**:
 
-| Brand | Product | Category | Price |
-|-------|---------|----------|-------|
-| Nike | Air Max 270 | Sports | $129.99 |
-| Adidas | Ultraboost 22 | Sports | $189.99 |
-| Converse | Chuck Taylor All Star | Casual | $59.99 |
-| Vans | Old Skool | Casual | $69.99 |
-| Cole Haan | Oxford | Formal | $149.99 |
-| Johnston & Murphy | Derby | Formal | $179.99 |
-| Nike | Jordan 1 Retro High | Sneakers | $169.99 |
-| New Balance | 574 | Sneakers | $84.99 |
-| Timberland | 6-Inch Boot | Boots | $199.99 |
-| Dr. Martens | 1460 | Boots | $159.99 |
-| Puma | Suede Classic | Casual | $74.99 |
-| Reebok | Club C 85 | Casual | $79.99 |
+| Brand             | Product               | Category | Price   |
+| ----------------- | --------------------- | -------- | ------- |
+| Nike              | Air Max 270           | Sports   | $129.99 |
+| Adidas            | Ultraboost 22         | Sports   | $189.99 |
+| Converse          | Chuck Taylor All Star | Casual   | $59.99  |
+| Vans              | Old Skool             | Casual   | $69.99  |
+| Cole Haan         | Oxford                | Formal   | $149.99 |
+| Johnston & Murphy | Derby                 | Formal   | $179.99 |
+| Nike              | Jordan 1 Retro High   | Sneakers | $169.99 |
+| New Balance       | 574                   | Sneakers | $84.99  |
+| Timberland        | 6-Inch Boot           | Boots    | $199.99 |
+| Dr. Martens       | 1460                  | Boots    | $159.99 |
+| Puma              | Suede Classic         | Casual   | $74.99  |
+| Reebok            | Club C 85             | Casual   | $79.99  |
 
 All products include:
+
 - Multiple sizes (6-13)
 - Stock quantities
 - Product images (Unsplash URLs)
@@ -119,12 +127,14 @@ All products include:
 ## 🚀 Quick Start Commands
 
 ### Start the Backend:
+
 ```bash
 cd backend
 ./start.sh
 ```
 
 ### Or Manual Setup:
+
 ```bash
 cd backend
 python3 -m venv venv
@@ -135,6 +145,7 @@ python app.py
 ```
 
 ### Test the Browse Now Feature:
+
 ```bash
 # Get all shoes
 curl http://localhost:5000/api/shoes
@@ -153,12 +164,15 @@ curl http://localhost:5000/api/shoes/category/Sports
 Your React frontend is already set up to work with this backend!
 
 ### Update Frontend API URL (if needed):
+
 In `frontend/src/services/api.js`:
+
 ```javascript
-const API_BASE_URL = 'http://localhost:5000/api';
+const API_BASE_URL = "http://localhost:5000/api";
 ```
 
 ### The Browse Now button will call:
+
 ```javascript
 // Already implemented in your frontend
 const response = await shoeService.getAllShoes();
@@ -170,6 +184,7 @@ const response = await shoeService.getAllShoes();
 ## 📡 API Response Examples
 
 ### Browse Now - GET /api/shoes
+
 ```json
 {
   "data": [
@@ -185,7 +200,7 @@ const response = await shoeService.getAllShoes();
       "stock": 50,
       "createdAt": "2024-12-20T10:30:00Z",
       "updatedAt": "2024-12-20T10:30:00Z"
-    },
+    }
     // ... more shoes
   ],
   "count": 12
@@ -193,6 +208,7 @@ const response = await shoeService.getAllShoes();
 ```
 
 ### Add to Cart - POST /api/cart/add
+
 ```json
 {
   "message": "Item added to cart",
@@ -208,7 +224,7 @@ const response = await shoeService.getAllShoes();
         "shoe": {
           "id": "shoe_id",
           "name": "Nike Air Max 270",
-          "price": 129.99,
+          "price": 129.99
           // ... full shoe details
         }
       }
@@ -222,6 +238,7 @@ const response = await shoeService.getAllShoes();
 ## 🎯 What You Can Do Now
 
 ### ✅ Backend is Ready For:
+
 1. ✨ **Browse Now functionality** - Main feature requested
 2. 👤 User registration and login
 3. 🛒 Full shopping cart management
@@ -231,6 +248,7 @@ const response = await shoeService.getAllShoes();
 7. 🧪 Testing with Postman collection
 
 ### 📝 Next Steps:
+
 1. **Start MongoDB:** `brew services start mongodb-community`
 2. **Start Backend:** `cd backend && ./start.sh`
 3. **Seed Data:** Script will prompt you
@@ -251,9 +269,10 @@ const response = await shoeService.getAllShoes();
 ✅ Order Management  
 ✅ Sample Data Seeded  
 ✅ **Browse Now Feature Ready**  
-✅ Documentation & Testing Tools  
+✅ Documentation & Testing Tools
 
 **The "Browse Now" button on your home page will:**
+
 - Navigate to `/shop` page
 - Call `shoeService.getAllShoes()`
 - Hit `GET /api/shoes` endpoint
